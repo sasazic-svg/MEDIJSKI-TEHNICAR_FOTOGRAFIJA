@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objektivi i leće u svemiru - Nastavni materijal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #666;
+            font-style: italic;
+        }
+
+        h2 {
+            color: #764ba2;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+            border-left: 5px solid #667eea;
+            padding-left: 15px;
+        }
+
+        h3 {
+            color: #667eea;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .intro {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 5px solid #667eea;
+        }
+
+        .image-container {
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .info-box {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #2196F3;
+        }
+
+        .warning-box {
+            background: #fff3cd;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #ffc107;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #667eea;
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .task-section {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .task-section h2 {
+            color: #d63031;
+            border-left-color: #d63031;
+        }
+
+        .step {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border-left: 4px solid #d63031;
+        }
+
+        .checklist {
+            list-style-type: none;
+            margin-left: 0;
+        }
+
+        .checklist li:before {
+            content: "✅ ";
+            margin-right: 10px;
+        }
+
+        .links-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        .links-section a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .links-section a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #ddd;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 1.8em;
+            }
+
+            h2 {
+                font-size: 1.4em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Objektivi i leće u svemiru</h1>
+            <p class="subtitle">Od NASA kamera do teleskopa - Nastavni materijal za 1. razred</p>
+        </header>
+
+        <div class="intro">
+            <h2>📸 Uvod: Fotografija izvan Zemlje</h2>
+            <p>Jeste li se ikad zapitali kakve kamere astronauti koriste u svemiru? Ili kako teleskopi poput Hubblea snimaju nevjerojatne slike dalekih galaksija? U ovom materijalu ćete otkriti kako objektivi rade u najzahtjevnijim uvjetima - od Međunarodne svemirske postaje do dubokog svemira!</p>
+        </div>
+
+        <section>
+            <h2>🎯 1. NASA kamere na Međunarodnoj svemirskoj postaji (ISS)</h2>
+
+            <div class="image-container">
+                <img src="https://www.nikon.com/company/news/2024/img/0207_mirrorless_03/img_01.jpg" alt="Nikon Z9 na ISS">
+                <p><em>Astronaut s Nikon Z9 kamerom na Međunarodnoj svemirskoj postaji</em></p>
+            </div>
+
+            <h3>Kakve kamere koriste astronauti?</h3>
+            <p>NASA već desetljećima koristi <strong>Nikon DSLR i mirrorless kamere</strong> na Međunarodnoj svemirskoj postaji. Od 2024. godine, astronauti koriste najnovije Nikon Z9 mirrorless kamere uz D6 i D5 DSLR modele.</p>
+
+            <div class="info-box">
+                <h3>Zašto baš Nikon?</h3>
+                <ul>
+                    <li><strong>Izdržljivost</strong>: Kamere su modificirane za rad u vakuumu i ekstremnim temperaturama</li>
+                    <li><strong>Pouzdanost</strong>: Nikonove kamere se koriste u svemiru od 1971. godine</li>
+                    <li><strong>Kvaliteta</strong>: Full-frame senzori do 45,7 megapiksela (Nikon Z9)</li>
+                    <li><strong>Fleksibilnost</strong>: Astronauti mogu mijenjati objektive ovisno o potrebama</li>
+                </ul>
+            </div>
+
+            <h3>Objektivi koji lete u svemir</h3>
+            <p>Na ISS-u astronauti koriste različite Nikkor objektive:</p>
+            <ul>
+                <li><strong>8-15mm riblje oko (fisheye)</strong>: Za snimanje unutrašnjosti postaje s širokim vidnim poljem</li>
+                <li><strong>14-24mm širokokutni</strong>: Za spektakularne pejzaže Zemlje iz orbite</li>
+                <li><strong>24-70mm standardni</strong>: Za svakodnevnu dokumentaciju rada i eksperimenata</li>
+                <li><strong>70-200mm telefoto</strong>: Za detaljne snimke specifičnih objekata</li>
+                <li><strong>400mm i 600mm super-telefoto</strong>: Za visoko rezolucijske snimke Zemlje</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🔭 2. Hubble svemirski teleskop: Moćno oko u orbiti</h2>
+
+            <div class="image-container">
+                <img src="https://science.nasa.gov/wp-content/uploads/2023/05/hubble-in-orbit-jpg.webp" alt="Hubble u orbiti">
+                <p><em>Hubble svemirski teleskop u orbiti oko Zemlje</em></p>
+            </div>
+
+            <h3>Što je Hubble?</h3>
+            <p>Hubble svemirski teleskop je najveći i najpoznatiji teleskop u Zemljinoj orbiti. Pokrenut je 1990. godine i još uvijek radi! Smješten je na visini od približno 547 km iznad Zemlje i kruži brzinom od 28.000 km/h.</p>
+
+            <h3>Ključne razlike između Hubblea i NASA kamera</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Karakteristika</th>
+                        <th>NASA kamere (ISS)</th>
+                        <th>Hubble teleskop</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Primarno zrcalo/objektiv</strong></td>
+                        <td>24-600mm objektivi</td>
+                        <td>Zrcalo promjera 2,4 metra</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Veličina senzora</strong></td>
+                        <td>36 x 24 mm (full-frame)</td>
+                        <td>Specijalizirani CCD senzori</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Kvantna učinkovitost</strong></td>
+                        <td>~40-50%</td>
+                        <td>Do 90%</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Namjena</strong></td>
+                        <td>Fotografija Zemlje i dokumentacija</td>
+                        <td>Duboki svemir i znanstvena istraživanja</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Rezolucija</strong></td>
+                        <td>Do 45,7 MP</td>
+                        <td>0,043 lučne sekunde</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Prikupljanje svjetlosti</strong></td>
+                        <td>Standardno za fotografiju</td>
+                        <td>40.000x više od ljudskog oka</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="info-box">
+                <h3>Kako Hubble "vidi"?</h3>
+                <p>Hubble koristi <strong>Ritchey-Chrétien reflektorski dizajn</strong> - sustav s dva zrcala:</p>
+                <ol>
+                    <li><strong>Primarno zrcalo</strong> (2,4 m promjera) - skuplja svjetlost iz svemira</li>
+                    <li><strong>Sekundarno zrcalo</strong> (0,3 m promjera) - fokusira svjetlost prema instrumentima</li>
+                    <li><strong>Znanstvene kamere</strong> - pretvaraju svjetlost u digitalne podatke</li>
+                </ol>
+                <p><strong>Zanimljivost:</strong> Hubble skuplja <strong>40.000 puta više svjetlosti</strong> od ljudskog oka!</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>🌌 3. James Webb svemirski teleskop: Nasljednik Hubblea</h2>
+
+            <div class="image-container">
+                <img src="https://science.nasa.gov/wp-content/uploads/2023/09/webb-unfold-the-universe-page-2560x1440-1.jpg" alt="James Webb teleskop">
+                <p><em>James Webb svemirski teleskop sa svojim zlatnim zrcalima</em></p>
+            </div>
+
+            <h3>Što čini Webb posebnim?</h3>
+            <p>James Webb Space Telescope (JWST) je lansiran 2021. godine i predstavlja najveći teleskop ikad lansiran u svemir. Nalazi se na udaljenosti od 1,5 milijuna kilometara od Zemlje!</p>
+
+            <h3>Webb vs. Hubble - Usporedba</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Karakteristika</th>
+                        <th>Hubble</th>
+                        <th>James Webb</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Promjer zrcala</strong></td>
+                        <td>2,4 metra</td>
+                        <td>6,5 metara</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Valne duljine</strong></td>
+                        <td>Vidljiva i UV svjetlost</td>
+                        <td>Infracrvena svjetlost</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Lokacija</strong></td>
+                        <td>Niska Zemljina orbita (547 km)</td>
+                        <td>Lagrangeova točka L2 (1,5 mil. km)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Temperatura rada</strong></td>
+                        <td>Sobna temperatura</td>
+                        <td>-233°C</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Lansiranje</strong></td>
+                        <td>1990. godina</td>
+                        <td>2021. godina</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="warning-box">
+                <p><strong>💡 Zašto infracrveno?</strong></p>
+                <p>Webb može vidjeti <strong>starije i udaljenije objekte</strong> jer infracrvena svjetlost prolazi kroz prašinu i plin koji blokiraju vidljivu svjetlost. To mu omogućava pogled na najranije galaksije u svemiru!</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>🔬 4. Leće u medicini i znanosti</h2>
+
+            <h3>Mikroskopski objektivi</h3>
+            <p>Mikroskopi koriste specijalizirane objektive s ekstremnim uvećanjima za promatranje mikroorganizama, stanica i drugih sitnih objekata:</p>
+
+            <ul>
+                <li><strong>Achromatski objektivi</strong>: Korigiraju kromatsku aberaciju za dvije valne duljine (crvenu i plavu)</li>
+                <li><strong>Plan objektivi</strong>: Imaju ravnu fokalnu plohu, što je bolje za fotografiju</li>
+                <li><strong>Fluorescent objektivi</strong>: Dizajnirani za promatranje osvijetljenih uzoraka fluorescencijom</li>
+                <li><strong>Oil immersion objektivi</strong>: Uronjeni u ulje za maksimalno uvećanje (100x i više)</li>
+            </ul>
+
+            <div class="info-box">
+                <h3>Zašto su mikroskopski objektivi drugačiji?</h3>
+                <ul>
+                    <li><strong>Kratka radna udaljenost</strong>: Samo nekoliko milimetara od uzorka</li>
+                    <li><strong>Visoka numerička apertura (NA)</strong>: Skupljaju puno svjetlosti iz vrlo malog područja</li>
+                    <li><strong>Ekstremna korekcija aberacija</strong>: Moraju biti optički gotovo savršeni za znanstvenu analizu</li>
+                    <li><strong>Specifična uvećanja</strong>: Standardna uvećanja su 4x, 10x, 40x, 100x</li>
+                </ul>
+            </div>
+
+            <h3>Endoskopski objektivi (medicina)</h3>
+            <p>Omogućavaju liječnicima da vide <strong>unutar ljudskog tijela</strong> bez velikih operacija:</p>
+            <ul>
+                <li>Promjer samo 2-5 mm (deblji od olovke!)</li>
+                <li>Fleksibilni ili kruti dizajn ovisno o primjeni</li>
+                <li>LED osvjetljenje integrirano u leću</li>
+                <li>Optika otporna na vlagu i tjelesne tekućine</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🎥 5. Specijalni objektivi za druge namjene</h2>
+
+            <h3>Industrijski Machine Vision objektivi</h3>
+            <p>Koriste se u <strong>automatizaciji, robotici i kontroli kvalitete</strong> u proizvodnji:</p>
+            <ul>
+                <li>Visoka rezolucija za detekciju najmanjih grešaka na proizvodima</li>
+                <li>Nizak distorzija za precizna mjerenja (manje od 0,1%)</li>
+                <li>Rad u teškim uvjetima (vibracije, temperatura, prašina)</li>
+                <li>Brzo fokusiranje za automatske sustave</li>
+            </ul>
+
+            <h3>Objektivi za podvodnu fotografiju</h3>
+            <ul>
+                <li>Dodatna zaštita od vode i pritiska</li>
+                <li>Korekcija refrakcije vode</li>
+                <li>Otpornost na koroziju slane vode</li>
+                <li>Širokokutni dizajn (voda smanjuje vidno polje za ~25%)</li>
+            </ul>
+        </section>
+
+        <div class="task-section">
+            <h2>📚 ZADATAK ZA RAD U PARU (45 minuta)</h2>
+
+            <h3>🔍 Istraživački projekt: "Objektivi u ekstremu"</h3>
+            <p><strong>Cilj:</strong> Istražiti i usporediti kako različiti objektivi rade u ekstremnim uvjetima</p>
+
+            <div class="step">
+                <h3>📌 Korak 1: Odabir teme (5 minuta)</h3>
+                <p>Odaberite JEDNU od sljedećih tema za istraživanje:</p>
+                <ul>
+                    <li><strong>Tema A:</strong> NASA kamere vs. amaterska astrofotografija</li>
+                    <li><strong>Tema B:</strong> Hubble teleskop vs. zemaljski teleskopi</li>
+                    <li><strong>Tema C:</strong> Mikroskopski objektivi vs. makro objektivi za fotografiju</li>
+                    <li><strong>Tema D:</strong> Objektivi za podvodnu fotografiju vs. svemirsku fotografiju</li>
+                </ul>
+            </div>
+
+            <div class="step">
+                <h3>🔎 Korak 2: Online istraživanje (20 minuta)</h3>
+                <p>Koristeći internet, pronađite sljedeće informacije:</p>
+                <ol>
+                    <li><strong>Tehničke specifikacije</strong> (žarišna duljina, apertura, veličina, masa)</li>
+                    <li><strong>Posebne modifikacije</strong> za ekstremne uvjete</li>
+                    <li><strong>Primjere fotografija</strong> snimljenih tim objektivima (minimalno 2-3)</li>
+                    <li><strong>Cijenu opreme</strong> (ako je javno dostupna)</li>
+                    <li><strong>Prednosti i nedostatke</strong> svakog pristupa</li>
+                </ol>
+            </div>
+
+            <div class="step">
+                <h3>📊 Korak 3: Izrada usporedbe (15 minuta)</h3>
+                <p>Napravite <strong>usporednu tablicu</strong> u Google Docs ili Word dokumentu koja sadrži:</p>
+                <ul>
+                    <li>Minimalno 5 karakteristika za usporedbu</li>
+                    <li>Prednosti i nedostatke svakog objektiva/sustava</li>
+                    <li>2-3 primjera slika <em>(obavezno navedite izvor!)</em></li>
+                    <li>Vašu preporuku: Koji bi sustav Vi odabrali i zašto?</li>
+                </ul>
+            </div>
+
+            <div class="step">
+                <h3>🎤 Korak 4: Prezentacija (5 minuta)</h3>
+                <p>Pripremite se za <strong>kratku 2-minutnu prezentaciju</strong> ostatku razreda:</p>
+                <ul>
+                    <li>Što ste otkrili u istraživanju?</li>
+                    <li>Što vas je najviše iznenadilo?</li>
+                    <li>Koju bi opremu Vi osobno odabrali i zašto?</li>
+                </ul>
+            </div>
+
+            <h3>📈 Evaluacijski kriteriji</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Kriterij</th>
+                        <th>Bodovi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Točnost i detalj tehničkih podataka</td>
+                        <td>0-3</td>
+                    </tr>
+                    <tr>
+                        <td>Kvaliteta i sveobuhvatnost usporedbe</td>
+                        <td>0-3</td>
+                    </tr>
+                    <tr>
+                        <td>Vizualni primjeri i navođenje izvora</td>
+                        <td>0-2</td>
+                    </tr>
+                    <tr>
+                        <td>Prezentacijske vještine i jasnoća izlaganja</td>
+                        <td>0-2</td>
+                    </tr>
+                    <tr>
+                        <td><strong>UKUPNO</strong></td>
+                        <td><strong>10</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="warning-box">
+                <h3>💻 Korisni izvori za istraživanje:</h3>
+                <ul>
+                    <li><strong>NASA službena stranica:</strong> <a href="https://www.nasa.gov" target="_blank">nasa.gov</a></li>
+                    <li><strong>Nikon svemirske kamere:</strong> <a href="https://www.nikon.com" target="_blank">nikon.com</a></li>
+                    <li><strong>Hubble Space Telescope:</strong> <a href="https://science.nasa.gov/mission/hubble" target="_blank">science.nasa.gov/mission/hubble</a></li>
+                    <li><strong>James Webb Telescope:</strong> <a href="https://science.nasa.gov/mission/webb" target="_blank">science.nasa.gov/mission/webb</a></li>
+                    <li><strong>PetaPixel (foto vijesti):</strong> <a href="https://petapixel.com" target="_blank">petapixel.com</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <section>
+            <h2>🎓 Što ste naučili?</h2>
+            <p>Nakon ovog materijala trebali biste moći:</p>
+            <ul class="checklist">
+                <li>Razlikovati NASA kamere od svemirskih teleskopa</li>
+                <li>Objasniti kako Hubble i Webb teleskopi rade</li>
+                <li>Usporediti objektive za različite namjene (medicinu, industriju, svemir)</li>
+                <li>Razumjeti zašto različite situacije zahtijevaju različite optičke sustave</li>
+                <li>Prepoznati osnovne tehničke specifikacije objektiva</li>
+            </ul>
+        </section>
+
+        <div class="links-section">
+            <h2>🔗 Dodatni izvori za znatiželjne učenike</h2>
+            <ol>
+                <li><strong>Nikon u svemiru:</strong> <a href="https://www.nikon.com/company/news/2024/0207_mirrorless_03.html" target="_blank">Nikon službena vijest o Z9 na ISS-u</a></li>
+                <li><strong>Hubble galerija slika:</strong> <a href="https://science.nasa.gov/mission/hubble" target="_blank">NASA Hubble Image Gallery</a></li>
+                <li><strong>James Webb prvi snimci:</strong> <a href="https://science.nasa.gov/mission/webb" target="_blank">Webb First Images</a></li>
+                <li><strong>Kako rade teleskopi:</strong> <a href="https://science.nasa.gov/mission/hubble/observatory/design/optics/" target="_blank">Hubble Optics Design</a></li>
+                <li><strong>ISS uživo kamera:</strong> <a href="https://www.nasa.gov/nasalive" target="_blank">NASA Live Stream</a></li>
+            </ol>
+        </div>
+
+        <footer>
+            <p><strong>Autor materijala:</strong> Prilagođeno za nastavni program medijskog tehničara</p>
+            <p><strong>Razina:</strong> 1. razred srednje škole</p>
+            <p><strong>Preporučeno vrijeme:</strong> 2 školska sata (90 minuta)</p>
+            <p><strong>Datum izrade:</strong> Veljača 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
